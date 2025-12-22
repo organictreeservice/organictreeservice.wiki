@@ -20,10 +20,10 @@ This professional insight reduces long-term risks and costs, keeping trees healt
 
 One of the key advantages of hiring a certified professional is the breadth of services available. Certified Arborist Tree Care encompasses more than just trimming. It includes:
 
-* Tree Pruning and Shaping: Proper pruning encourages strong structure, improves air circulation, and enhances natural beauty.
-* Tree Health Assessments: Regular inspections catch issues early, from nutrient deficiencies to disease outbreaks.
-* Cabling and Bracing: Structural support prevents limb failure in older or high-risk trees.
-* Removal and Replacement: When a tree is diseased or unsafe, arborists handle removal efficiently and suggest suitable replacements.
+* **Tree Pruning and Shaping:** Proper pruning encourages strong structure, improves air circulation, and enhances natural beauty.
+* **Tree Health Assessments:** Regular inspections catch issues early, from nutrient deficiencies to disease outbreaks.
+* **Cabling and Bracing:** Structural support prevents limb failure in older or high-risk trees.
+* **Removal and Replacement:** When a tree is diseased or unsafe, arborists handle removal efficiently and suggest suitable replacements.
 
 By addressing all aspects of tree care, certified arborists ensure longevity, safety, and beauty in your landscape.
 

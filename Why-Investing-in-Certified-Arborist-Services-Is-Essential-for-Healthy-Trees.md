@@ -15,7 +15,8 @@ With Certified Arborist Services, homeowners and businesses gain access to speci
 * Manage tree growth for safety and aesthetics
 
 This professional insight reduces long-term risks and costs, keeping trees healthy for years to come.
-Comprehensive Care with Certified Arborist Tree Care
+
+**Comprehensive Care with Certified Arborist Tree Care**
 
 One of the key advantages of hiring a certified professional is the breadth of services available. Certified Arborist Tree Care encompasses more than just trimming. It includes:
 

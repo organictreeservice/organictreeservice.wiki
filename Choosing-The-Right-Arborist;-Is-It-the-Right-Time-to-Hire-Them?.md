@@ -7,7 +7,7 @@ If you are wondering when the right time is to hire an [**Arborist in Asheville*
 Are you having any issues with the tree? Make sure to call the right professionals. Well, if you need trimming services, the best time to trim your trees is, of course, in the cooler winter season. In case you find a tree in your way in danger of toppling over, you need to take the right step immediately. 
 In case you find your trees are dying or diseased, you should immediately hire an [**Arborist in Asheville**](https://organictreeservices.com/services.php). It offers you a chance to save the tree before it damages you or others. 
 
-**Is It the Right Time to Hire an Arborist? **
+**Is It the Right Time to Hire an Arborist?**
 
 You may spend a considerable amount of time in the yard or garden, but you also think trees can take care of themselves. However, in reality, trees also need proper care and medication. In addition, trees can have huge value on a property. In fact, a well-maintained tree can be a substantial investment. Ideally, most people hire an Arborist when the tree is damaged. However, they are also responsible for pruning, maintaining, and improving the health of the tree. In fact, they can create a better tree structure to reduce wind resistance.
 

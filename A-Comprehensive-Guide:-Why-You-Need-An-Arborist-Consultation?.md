@@ -1,6 +1,6 @@
 **_Arborists are trained professionals who ensure tree health, safety, and growth through services like planting, pruning, and disease management. A proper consultation helps identify risks, maintain tree vitality, and plan effective care, making professional expertise essential for successful and sustainable tree maintenance._**
 
-[image.png](/organictreeservice/organic-tree-services/-/wikis/uploads/cd9b931d2523b51192137ae24f0b821a/image.png){width="750" height="429"}
+<img width="750" height="429" alt="image" src="https://github.com/user-attachments/assets/4ab9cbf8-fc86-43b2-ad70-3b36d3a480e7" />
 
 **Are You Curious About The Role Of An Arborist?**
 
